@@ -1,0 +1,34 @@
+name: NextOnOTT 4-Hourly Scraper (6x Daily)
+
+on:
+  schedule:
+    # Runs 6 times a day in equal 4-hour intervals:
+    # 00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC
+    # (04:00, 08:00, 12:00, 16:00, 20:00, 00:00 Dubai / GST)
+    - cron: '0 */4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scrape-and-update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install scraper dependencies
+        run: pip install requests beautifulsoup4 feedparser
+      - name: Run 4-hourly OTT, Theatre & Cast Portrait scraper
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: python scraper.py
+      - name: Commit updated catalogs
+        run: |
+          git config user.name "NextOnOTT Scraper Bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/*.json
+          git diff --staged --quiet || git commit -m "chore: 4-hourly NextOnOTT catalog, theatre & cast portrait update"
+          git push
