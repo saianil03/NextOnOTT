@@ -2,21 +2,25 @@ name: NextOnOTT 4-Hourly Scraper (6x Daily)
 
 on:
   schedule:
-    # Runs 6 times a day in equal 4-hour intervals:
-    # 00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC
-    # (04:00, 08:00, 12:00, 16:00, 20:00, 00:00 Dubai / GST)
-    - cron: '0 */4 * * *'
+    # Off-minute 4-hour intervals to avoid GitHub's :00 traffic drops:
+    # 00:17, 04:17, 08:17, 12:17, 16:17, 20:17 UTC
+    # (04:17, 08:17, 12:17, 16:17, 20:17, 00:17 Dubai / GST)
+    - cron: '17 */4 * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: nextonott-scraper
+  cancel-in-progress: false
+
 jobs:
   scrape-and-update:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.11'
       - name: Install scraper dependencies
@@ -30,5 +34,4 @@ jobs:
           git config user.name "NextOnOTT Scraper Bot"
           git config user.email "bot@users.noreply.github.com"
           git add data/*.json
-          git diff --staged --quiet || git commit -m "chore: 4-hourly NextOnOTT catalog, theatre & cast portrait update"
-          git push
+          git diff --staged --quiet || (git commit -m "chore: 4-hourly NextOnOTT catalog, theatre & cast portrait update" && git pull --rebase origin main && git push)
