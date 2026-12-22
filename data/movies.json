@@ -2114,5 +2114,30 @@
     "sourceUrl": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPN0hMSENqYmd5Z3g1QnUtaXUtSXlabkhvRmFCNmZ1Ym50T0x6RFRqeHlGazNYZlczdWZObWd1dkE4WmxNYTVZNnJvVEM1OFUtbk4yY2t2d1Bqd2N4eXhUSGhCQlRLVEVDY2Nqb1FFNTYteEhqcS1kcDFZMUdUNkZSdC1MOU8yRTFZRHl6NGpvZXA1ajQxazJSbkVHcGdKeUxUSm5nM1Z3bXoyS0R2WTBkaFpkVkd3RXpxWGEtZFlfSWYtNnUwUkN5OS1VbHBzSkkxaUcxanVIMVBRdDNTQWwzbkN6ODVpdEFoVWs3dllDTUdSZVXSAfgBQVVfeXFMUDBjNjJSQzh2amtadExrTHRFM01QMVhOMUNUMEh5NEp0R29ISGswdTBFdUlCMFN5ZFRKVVFlY2RvVThBZGpmWEdyVlVxTU1kYmRiRHFEb25QUUZZb1g5bTFYQlVUakZsNzIwa0dxZkZBYTZWOWx5Sm45eWY0SDNUbG5wQ0c5UzFLTEhXVHRYY1I0Q0xCWk05ME8xN3hSVFd3akUzN1dYcEtSTDM1ZV9ubk0yWmp6UmxVbnhOTlhSdDBpNV9xdzVsMXU1ajA4MEFBU3hFM05sUDZ1aFc4aDJfcm51Q1JCdDlwMEZycUdSaE5OS05vWkJMbG8?oc=5",
     "poster": "",
     "trailerId": ""
+  },
+  {
+    "id": "every-movie-and-tv-show-2027-1",
+    "title": "Every Movie and TV Show",
+    "language": "English",
+    "year": 2027,
+    "month": 1,
+    "releaseDate": "2027-01-20",
+    "displayDate": "Jan 20, 2027",
+    "status": "Upcoming",
+    "platform": [
+      "Netflix"
+    ],
+    "format": "Movie",
+    "genre": "OTT Release",
+    "director": "TBA",
+    "cast": [
+      "Cast details pending"
+    ],
+    "plot": "Every Movie and TV Show Coming to Netflix in January 2027 ComicBook.com",
+    "note": "Auto-scraped on 2026-12-22 (4-hourly pipeline)",
+    "sourceTitle": "ComicBook.com",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVUV0NDhpdzl4aXRGSW9YbkFBWGh3Q2NfSzNzTHRhUFhGSTFyY3hsNmN0enVDS0xNQXFBZ3FCeHJUSXE4QUQzQXRtUEhfYVQ0Q2VIXzBRc1I3UnNIdHdnUVBfT2dmQ01lTDhBTWFLQVNQVlAzSVEwZHBMODJ6YzZLZEd0MXBKcXVZSDNTX3FZbm9DZUFxUjdr?oc=5",
+    "poster": "",
+    "trailerId": ""
   }
 ]
