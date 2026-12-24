@@ -2239,5 +2239,55 @@
     "sourceUrl": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVGh1QlM3Q1c1UGdtMmY5STUyZDJHSU5mYTQxeDFreDJ3Zk01NWhCN1Z5bjNWLS1IVzFEZzI1LXc4RzU1TDUxcnJxUGJYa0FtdkhNTGtjLUFJTEU1Y2hOX2xkMm9FRVk2X1dEZGIyVlZubkZ1S3haTDRrU20yOGVCRVkwODQ1Ry1FVFhqNHdNbmttbDI1Uk42SWQwM0cwWkNaRUhTcExQQ2NmTjlxb091QnJhRnQ1aHJkVHVUakVGdXM5ZkNCV21SM2NNTE9TRlhwMjlrZVd0dWJxS1N0VGZjZkpObk1icWlGSWln?oc=5",
     "poster": "",
     "trailerId": ""
+  },
+  {
+    "id": "s-telugu-hit-2026-12",
+    "title": "s Telugu hit",
+    "language": "Telugu",
+    "year": 2026,
+    "month": 12,
+    "releaseDate": "2026-12-25",
+    "displayDate": "Dec 25, 2026",
+    "status": "Upcoming",
+    "platform": [
+      "Netflix"
+    ],
+    "format": "Movie",
+    "genre": "OTT Release",
+    "director": "TBA",
+    "cast": [
+      "Cast details pending"
+    ],
+    "plot": "Dulquer Salmaan's Telugu hit 'Aakasamlo Oka Tara' to premiere on Netflix on December 25 Mathrubhumi English",
+    "note": "Auto-scraped on 2026-12-24 (4-hourly pipeline)",
+    "sourceTitle": "Mathrubhumi English",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQb1dsNzlnWWhWY1I5cHZSSDR2cE5YRERWNDdreUphb0dYVnQ2Y2k3UlFZU0J5VzhyQzNyRXRQdWFwOXBMbkp4ZGUtaGQ4Z3gwWnlXMFRDbmNMYUJmd3djak1oYVVTSVBSZXVGVGRVTURBVGVpdktjRHNKWVNrZ3RJMnctR3Z6aUtGNTRSaW02SzJrZkh1Qm5QSE1tcVEtUTBPTllPYU9oejRBbEhLMnFmQmwyb1hxYWNnd1VhaGdudTNtQmF4Sm8tX0ZaMHkyU3VQSm5KdVFRakVQMWfSAeABQVVfeXFMTUFYMm1WWWxVclcyTndtbE94dVZfTXQ2ajd4SkRSa21WNGlRa0Ztb0tqb1pIalJCVVc3Z09rNzBjTEpKeHZZSDBJR0tVTVZJMExaT29vV0NpeGR0aldkcm9iRWJaY0RYeGQ1X0VqeHI3c0pHcjJndjhXQUV4THhVTUNsUHEwSzdIU3ZiTUs4OXduVWVKLU14aGgxT2k5LTlEWXpmVnRQR3RQeFpQNEVHZ2FwaXpraHV4X3dEdFJaWm9xWGdvMXZrMzV3dENvYldKekN3OUVJV0FzR2xLcmUxNHE?oc=5",
+    "poster": "",
+    "trailerId": ""
+  },
+  {
+    "id": "jumanji-open-world-2026-12",
+    "title": "Jumanji: Open World",
+    "language": "English",
+    "year": 2026,
+    "month": 12,
+    "releaseDate": "2026-12-28",
+    "displayDate": "TBA (Dec 2026)",
+    "status": "TBA",
+    "platform": [
+      "Netflix"
+    ],
+    "format": "Movie",
+    "genre": "OTT Release",
+    "director": "TBA",
+    "cast": [
+      "Cast details pending"
+    ],
+    "plot": "When Will ‘Jumanji: Open World’ Be On Netflix? What's on Netflix",
+    "note": "Auto-scraped on 2026-12-24 (4-hourly pipeline)",
+    "sourceTitle": "What's on Netflix",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ2RERmZmTkdmTjBRNEFNZWcwcFBuTkFjMUEzN1ZJbFBrbmp6M0dlTlpLMVdmTFh2aDY0R0w2bDlIbFh4M1RQRWJmZ0N0RS02VXE4bExvaGlfUkozQ3VmOTZZSGFTWGtwM2kzT1lsX1FzRTFjMlN3MjhaaEZ0N2ZiQXFYeVA?oc=5",
+    "poster": "",
+    "trailerId": ""
   }
 ]
