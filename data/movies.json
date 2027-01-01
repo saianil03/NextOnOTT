@@ -2964,5 +2964,55 @@
     "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYV0plQ1REM1hKMmVGTjNtcmM1NkE1ZlNDVnA0QkJTQ3NkYVRWRHZuSVBxUzdyWUtBTzE3RVZlT0twZGNQMGJDQkVFcGxsdmNTSUdDNkpkcHB1Qjkw?oc=5",
     "poster": "",
     "trailerId": ""
+  },
+  {
+    "id": "s-what-2027-1",
+    "title": "s What",
+    "language": "English",
+    "year": 2027,
+    "month": 1,
+    "releaseDate": "2027-01-20",
+    "displayDate": "Jan 20, 2027",
+    "status": "Upcoming",
+    "platform": [
+      "Prime Video"
+    ],
+    "format": "Movie",
+    "genre": "OTT Release",
+    "director": "TBA",
+    "cast": [
+      "Cast details pending"
+    ],
+    "plot": "Here's What's Coming to Prime Video in January 2027 Exclaim!",
+    "note": "Auto-scraped on 2027-01-01 (4-hourly pipeline)",
+    "sourceTitle": "Exclaim!",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQ1RaQWVLVGpINTMxOW96QU55Zm5KMk5sdUZBekJTS1VORnk1YnFtZWlhek0xdjdkMHVVTUJYYUZvay1iYkI4V1RjeFRXMUpUMV9UbW5lUWpiT2dqeW5xT3ZvdmJBYVpSdVV5WDliZHl1U2ZQcG5wblRFMnVGUVJrY2VJY3VQYnEzUG0w?oc=5",
+    "poster": "",
+    "trailerId": ""
+  },
+  {
+    "id": "high-octane-adventures-2027-1",
+    "title": "high-octane adventures",
+    "language": "English",
+    "year": 2027,
+    "month": 1,
+    "releaseDate": "2027-01-28",
+    "displayDate": "TBA (Jan 2027)",
+    "status": "TBA",
+    "platform": [
+      "Apple TV+"
+    ],
+    "format": "Movie",
+    "genre": "OTT Release",
+    "director": "TBA",
+    "cast": [
+      "Cast details pending"
+    ],
+    "plot": "I’m surprised Apple TV is skipping cinemas with a 2026 slate full of ‘high-octane adventures’ and ‘family-friendly thrills’ TechRadar",
+    "note": "Auto-scraped on 2027-01-01 (4-hourly pipeline)",
+    "sourceTitle": "TechRadar",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOTTE0UXlRT2hTdW5pMFFwMElNZ1h3a2ZnNktrZ2ZUaEkxN2cxdHQzWXJLWGN6aVlSR203N1hNS0FKanY2QTYwSHVsQU9qLUp6VC1uUWdZSjZWdHFIcmpDNFB5N3hyWW5XUUo1U1A5ZU0tMkN0MHZCYWxFUVBJNFlGNnNNa3VNbUplSFZtbHRfcDVWUTZkYTZnV0NDeHpiQktSRlNrZUxDdzJ1aXp4R1Rldk9mbE41MloxVGtJRGxCcXNnQTBCUy02eVFLYk5KdTNtbFBjRXhBMmhab0FBSGZDWVhvd0U4eE1Mc3llQ0F1eVdjLWRSNWE2bG9lbVhZNlAyVklXYjZLZEhqLVFOakFhUnNTUmx1ai1wT1BKbEhVdms1UTFK?oc=5",
+    "poster": "",
+    "trailerId": ""
   }
 ]
